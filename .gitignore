@@ -1,0 +1,33 @@
+# Python & virtual environments
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Runtime app data, SQLite DB, uploads, snapshots & model weights
+backend/data/
+*.db
+*.db-shm
+*.db-wal
+*.pt
+*.onnx
+
+# Frontend dependencies & build artifacts
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Environment & IDE files
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
